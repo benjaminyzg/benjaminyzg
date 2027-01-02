@@ -47,7 +47,7 @@ $w.onReady(function () {
         tag: 'Wix Velo · Shadow DOM',
         title: 'Focus Machinery: Migrating Legacy Iframes to GitHub-Backed Web Components',
         context:
-          'Industrial B2B storefront (focusmachinery.com.sg) spanning multiple Kleentek product lines (TP, KF, DH, EDH) plus Sustainability, About, and industry-vertical pages.',
+          'Industrial B2B storefront (focusmachinery.com.sg) spanning multiple KLEENTEK product lines (TP, KF, DH, EDH) plus Sustainability, About, and industry-vertical pages.',
         problem:
           'Legacy HTML/CSS iframe embeds created inconsistent styling, awkward mobile heights, excessive vertical scrolling, and error-prone manual edits inside the Wix Editor.',
         approach: [
