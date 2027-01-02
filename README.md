@@ -54,3 +54,29 @@ Update any text, URLs, or card items dynamically from your page code without edi
 $w.onReady(function () {$w('#byHero1').setAttribute('headline', 'Your Custom Headline');
   $w('#byHero1').setAttribute('primary-url', '/store');
 });
+---
+
+### 3. Wix Stores Product Listing Copy
+In your **Wix Dashboard → Store Products → Products → New Product → Digital File**, paste the following:
+
+* **Name:** `Wix Shadow DOM Custom Element Starter Pack`
+* **Price:** `SGD $39`
+* **Description:**
+  > Stop fighting broken Wix iframe embeds and leaking CSS. This starter pack gives you 4 clean, single-file Shadow DOM Web Components (`.js`) engineered for fast loading, full style isolation, and compact mobile-first UX (including horizontal swipeable card carousels and edge-bleeding sections).
+  >
+  > **What's inside:**
+  > * `by-header.js` — Minimal navigation bar with horizontal mobile swipe links
+  > * `by-hero.js` — Responsive hero with dual CTAs & scrollable focus chips
+  > * `by-cards-carousel.js` — JSON-driven 3-column grid (desktop) / snap-scroll carousel (mobile)
+  > * `by-about-footer.js` — Clean bio & direct links block
+  > * `README.md` with step-by-step Wix Velo + GitHub wiring instructions
+  >
+  > **Works with:** Wix Classic Editor (Velo enabled) and GitHub-backed Wix workflows. Instant digital download (`.zip`).
+
+---
+
+### 4. Quick End-to-End Check
+1. Upload `wix-shadow-dom-starter-pack-v1.zip` as the Digital File on that product.
+2. Create a **100% off test coupon** in **Marketing → Coupons** (or use a test payment if enabled) and run one checkout on your published site to verify the download link arrives automatically.
+
+Once that's live, we can draft your **Services & Bookings** setup (titles, durations, descriptions, and intake questions) for `/bookings`. Want to tackle that next?
