@@ -1,10 +1,11 @@
-// API Reference: https://www.wix.com/velo/reference/api-overview/introduction
-// “Hello, World!” Example: https://learn-code.wix.com/en/article/hello-world
-
 $w.onReady(function () {
-    // Write your JavaScript here
-
-    // To select an element by ID use: $w('#elementID')
-
-    // Click 'Preview' to run your code
+  const cases = $w('#byCaseStudies1');
+  cases.setAttribute('eyebrow', 'PORTFOLIO · CASE STUDIES');
+  cases.setAttribute('heading', 'Selected Engineering Work');
+  cases.setAttribute(
+    'subtext',
+    'A closer look at how I replace fragile workarounds with clean, maintainable architectures.'
+  );
+  cases.setAttribute('cta-label', 'Discuss a Project');
+  cases.setAttribute('cta-url', '/bookings');
 });
